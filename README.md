@@ -1,3 +1,5 @@
+> **Moved:** fenced-load now lives in [pdrakeweb/claude-skills](https://github.com/pdrakeweb/claude-skills/tree/main/fenced-load), with its full history. This repo is kept as a snapshot and won't get updates.
+
 # fenced-load
 
 An agent skill (Claude Code `SKILL.md` format) plus scripts that confine **deliberate CPU load** (busy-loops, stress and soak tests, repeat-under-load flake hunts, saturating benchmarks) to the machine's **least-preferred physical core**. Interactive use, desktop streaming, and the cores the OS favors for foreground work never have to compete with it.
